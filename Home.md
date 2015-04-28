@@ -1,9 +1,9 @@
-Welcome to the HorizonImmersive wiki!
+### Welcome to the HorizonImmersive wiki!
 
 
 
-Forum
+[Forum](https://github.com/johannataar/HorizonImmersive/wiki/Forum)
 
-Inspirations
+[Inspirations](https://github.com/johannataar/HorizonImmersive/wiki/Inspirations)
 
-Software references
+[Software references](https://github.com/johannataar/HorizonImmersive/wiki/Software-references)
